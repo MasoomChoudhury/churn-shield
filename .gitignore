@@ -1,0 +1,4 @@
+# Files to ignore
+churn_comment.py
+interview.md
+.DS_Store
